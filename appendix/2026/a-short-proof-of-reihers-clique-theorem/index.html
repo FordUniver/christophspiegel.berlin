@@ -1,0 +1,462 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fafbfc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161c20" media="(prefers-color-scheme: dark)">
+<script src="/assets/js/theme.js"></script>
+
+<!-- Begin Jekyll SEO tag v2.9.0 -->
+<title>When AI makes a proof shorter | Christoph Spiegel</title>
+<meta name="generator" content="Jekyll v4.4.1">
+<meta property="og:title" content="When AI makes a proof shorter">
+<meta name="author" content="Christoph Spiegel">
+<meta property="og:locale" content="en">
+<meta name="description" content="A remarkably short Motzkin–Straus-type proof of Reiher’s clique density theorem, translated from its original Astra-lese to human">
+<meta name="twitter:description" property="og:description" content="A remarkably short Motzkin–Straus-type proof of Reiher’s clique density theorem, translated from its original Astra-lese to human">
+<link rel="canonical" href="https://christophspiegel.berlin/appendix/2026/a-short-proof-of-reihers-clique-theorem/">
+<meta property="og:url" content="https://christophspiegel.berlin/appendix/2026/a-short-proof-of-reihers-clique-theorem/">
+<meta property="og:site_name" content="Christoph Spiegel">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-21T00:00:00+01:00">
+<meta property="article:modified_time" content="2026-12-21T00:00:00+01:00">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="When AI makes a proof shorter">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Christoph Spiegel","url":"https://christophspiegel.berlin"},"dateModified":"2026-12-21T00:00:00+01:00","datePublished":"2026-12-21T00:00:00+01:00","description":"A remarkably short Motzkin–Straus-type proof of Reiher’s clique density theorem, translated from its original Astra-lese to human","headline":"When AI makes a proof shorter","mainEntityOfPage":{"@type":"WebPage","@id":"https://christophspiegel.berlin/appendix/2026/a-short-proof-of-reihers-clique-theorem/"},"url":"https://christophspiegel.berlin/appendix/2026/a-short-proof-of-reihers-clique-theorem/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  <meta name="citation_title" content="When AI makes a proof shorter">
+  <meta name="citation_author" content="Christoph Spiegel">
+  <meta name="citation_publication_date" content="2026/12/21">
+  <meta name="citation_fulltext_html_url" content="https://christophspiegel.berlin/appendix/2026/a-short-proof-of-reihers-clique-theorem/">
+  <meta name="citation_language" content="en">
+  <meta name="DC.relation.ispartof" content="Appendix">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX citation" href="/appendix/citations/spiegel20261221-a-short-proof-of-reihers-clique-theorem.bib">
+
+<link type="application/atom+xml" rel="alternate" href="https://christophspiegel.berlin/appendix/feed.xml" title="Christoph Spiegel">
+<link rel="icon" href="/assets/images/favicon.svg?v=cs-auto" type="image/svg+xml">
+
+  <link rel="stylesheet" href="/assets/vendor/katex/katex-swap.min.css">
+
+<link rel="stylesheet" href="/assets/css/main.css">
+
+  <link rel="stylesheet" href="/assets/posts/reiher/scallops.css">
+
+<script defer="" data-domain="christophspiegel.berlin" data-api="https://plausible.iol.zib.de/api/event" src="/assets/vendor/plausible/script.js"></script>
+
+  </head>
+  <body class="layout-post section-appendix">
+    <a class="skip-link" href="#content">Skip to content</a>
+    
+
+<header class="site-header">
+  <div class="site-shell site-header-inner" data-nav-mode="menu">
+    <a class="site-wordmark" href="/" aria-label="Christoph Spiegel, home">
+      <span class="wordmark-full">Christoph Spiegel</span>
+      <span class="wordmark-compact" aria-hidden="true">CS</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary">
+      <details class="site-nav-disclosure">
+        <summary class="site-nav-toggle" aria-controls="primary-page-links" aria-label="Appendix, select page">
+          <span>Appendix</span>
+          <span class="nav-chevron" aria-hidden="true"></span>
+        </summary>
+        <ul class="site-nav-list" id="primary-page-links">
+          <li>
+            <a href="/">Home</a>
+          </li>
+          <li>
+            <a href="/research/">Research</a>
+          </li>
+          <li>
+            <a href="/teaching/">Teaching</a>
+          </li>
+          
+          
+          <li>
+            <a href="/appendix/" aria-current="page">Appendix</a>
+          </li>
+        </ul>
+      </details>
+    </nav>
+  </div>
+</header>
+
+    <main id="content" class="site-main" tabindex="-1">
+      
+        
+  <div class="plane-shape-field plane-shape-field--page" data-plane-shapes="" data-plane-figures="{&quot;type&quot;:&quot;weighted-clique&quot;}" aria-hidden="true"></div>
+
+
+      
+      <article class="post h-entry">
+  <header class="post-header site-shell">
+    <p class="post-kicker">Appendix</p>
+    <h1 class="post-title p-name">When AI makes a proof shorter</h1>
+    <p class="post-description p-summary">A remarkably short Motzkin–Straus-type proof of Reiher's clique density theorem, translated from its original Astra-lese to human</p>
+    <div class="post-meta">
+      <time class="dt-published" datetime="2026-12-21T00:00:00+01:00">21 December 2026</time>
+      
+      
+        <div class="post-topics">
+          <span class="post-meta-separator" aria-hidden="true">·</span>
+          <ul class="topic-list" aria-label="Topics">
+            <li>extremal combinatorics</li><li>short proofs</li>
+          </ul>
+        </div>
+      
+      
+        <a class="citation-trigger" aria-label="Cite this post" href="/appendix/citations/spiegel20261221-a-short-proof-of-reihers-clique-theorem.bib" download="spiegel20261221-a-short-proof-of-reihers-clique-theorem.bib"><span>CITE</span><svg class="citation-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor"><path d="M4 5h6v7c0 4-2 6-6 7v-2c2.5-1 3.5-2.5 3.5-5H4V5Zm10 0h6v7c0 4-2 6-6 7v-2c2.5-1 3.5-2.5 3.5-5H14V5Z"></path></svg>
+</a>
+      
+    </div>
+  </header>
+
+  <div class="post-layout site-shell">
+    <div class="post-content e-content">
+      
+<p><em>As the number of AI-generated resolutions of long-standing open problems with sometimes ridiculous page counts seems to explode, I thought it would be nice to do the opposite: a proof of an existing result that is remarkably short, in this case for Reiher’s clique density theorem. At 25 pages, the original paper is not particularly dense, but still far from a short read. What follows was found with Astra 6.3 while working on a related problem with Grigoriy Blekherman, Daniel Brosch, Bernard Lidický, Dhruv Mubayi, Florian Pfender, and Annie Raymond (to appear soon). I heavily revised and rewrote the original <a href="/assets/posts/reiher/reiher-clique-density-astra.pdf">4-page output</a> into its current <a href="/assets/posts/reiher/reiher-clique-density.pdf">2-page form</a>.</em></p>
+
+<p>A <span class="math inline">\(K_r\)</span>-free graph on <span class="math inline">\(n\)</span> vertices has at most <span class="math inline">\((r-2) / (2(r-1)) \, n^2\)</span> edges by Turán’s theorem <span class="citation">[<a class="citation-link" href="#ref:1941:Turan:ExtremalGraph" title="Turán (1941), &quot;On an extremal problem in graph theory&quot;, Matematikai és Fizikai Lapok 48, 436–452">17</a>]</span>, attained asymptotically by balanced complete <span class="math inline">\((r-1)\)</span>-partite graphs. Above that threshold, the <em>clique density problem</em> asks for the minimum number of <span class="math inline">\(r\)</span>-cliques in a graph of given order and size.</p>
+
+<section class="environment environment-theorem" data-kind="theorem" id="thm:reiher" data-number="1">  <header class="environment-head"><span class="environment-label">Theorem&nbsp;1</span><span class="environment-title">Reiher <span class="citation">[<a class="citation-link" href="#ref:2016:Reiher:CliqueDensity" title="Reiher (2016), &quot;The clique density theorem&quot;, Annals of Mathematics 184(3), 683–707">15</a>]</span></span></header>
+  <div class="environment-body">
+    <p>Any nonempty finite simple graph <span class="math inline">\(G\)</span> contains at least</p>
+    <section class="environment environment-equation" data-kind="equation">
+      <div class="equation-body">
+        <div class="equation-math">\[    \tbinom{k}{r} a^r + \tbinom{k}{r-1} a^{r} b\]
+</div>
+      </div>
+    </section>
+    <p>cliques of size <span class="math inline">\(r \ge 3\)</span>, where <span class="math inline">\(k \ge 1\)</span> is the unique integer and <span class="math inline">\(0 &lt; a\)</span> and <span class="math inline">\(0 \le b &lt; 1\)</span> the unique real numbers satisfying</p>
+    <section class="environment environment-equation" data-kind="equation" id="eq:a-b-def" data-number="1">
+      <div class="equation-body">
+        <div class="equation-math">\[    {k + b = v_G / a,} \allowbreak
+    {\tbinom{k}{2} + k b = e_G / a^2 .}
+\tag{1}\]
+</div>
+      </div>
+    </section>
+  </div>
+</section>
+
+<p>Eliminating <span class="math inline">\(a\)</span> from <a class="xref" href="#eq:a-b-def" aria-label="Equation 1">Equation 1</a> gives <span class="math inline">\(1 - 2e_G / v_G^2 = (k + b^2)/(k + b)^2\)</span>. As <span class="math inline">\(b\)</span> runs through <span class="math inline">\([0, 1)\)</span>, the right-hand side decreases strictly from <span class="math inline">\(1/k\)</span> toward <span class="math inline">\(1/(k+1)\)</span>, determining <span class="math inline">\(k\)</span>, <span class="math inline">\(b\)</span>, and hence <span class="math inline">\(a\)</span> uniquely.</p>
+
+<p>The bound was originally conjectured by Lovász and Simonovits in the 1970s <span class="citation">[<a class="citation-link" href="#ref:1983:LovaszSimonovits:SubgraphsGraph" title="Lovász and Simonovits (1983), &quot;On the number of complete subgraphs of a graph II&quot;, Studies in Pure Mathematics: To the Memory of Paul Turán">7</a>]</span>. Whenever <span class="math inline">\(a\)</span> is an integer, equality is attained by the complete multipartite graph with <span class="math inline">\(k\)</span> parts of size <span class="math inline">\(a\)</span> and one additional part of size <span class="math inline">\(v_G - ka = ba\)</span> if <span class="math inline">\(b&gt;0\)</span>. Rounding the part sizes and adjusting <span class="math inline">\(O(v_G)\)</span> edges shows that the bound is asymptotically tight in general. The interesting thing about this result is the subtly concave “arches”, one for each <span class="math inline">\(k \ge r-1\)</span>, in an otherwise convex picture.</p>
+
+<figure class="environment environment-figure bare scallops" data-kind="figure">
+  <div class="figure-body">
+    <p><img src="/assets/posts/reiher/scallops.svg" alt="The triangle bound rises from zero at edge density 1/2 to 1/6 at density 1. The inset enlarges the first scallop and its chord. The graphon and the weighted graph illustrate the same multipartite construction."></p>
+  </div>
+  <figcaption class="figure-caption"><span class="environment-label">Figure</span><span class="environment-title">Minimum clique density at a given edge density.</span></figcaption>
+</figure>
+
+<p>Early bounds were tight only at the Turán densities where <span class="math inline">\(b = 0\)</span>. Goodman <span class="citation">[<a class="citation-link" href="#ref:1959:Goodman:AcquaintancesStrangers" title="Goodman (1959), &quot;On Sets of Acquaintances and Strangers at any Party&quot;, The American Mathematical Monthly 66(9), 778–783">3</a>]</span>, Moon and Moser <span class="citation">[<a class="citation-link" href="#ref:1962:MoonMoser:Turan" title="Moon and Moser (1962), &quot;On a problem of Turán&quot;, Publications of the Mathematical Institute of the Hungarian Academy of Sciences, Series A 7, 283–286">9</a>]</span>, and Nordhaus and Stewart <span class="citation">[<a class="citation-link" href="#ref:1963:NordhausStewart:TrianglesGraph" title="Nordhaus and Stewart (1963), &quot;Triangles in an Ordinary Graph&quot;, Canadian Journal of Mathematics 15, 33–41">12</a>]</span> gave a convex lower bound for <span class="math inline">\(r = 3\)</span>. Moon and Moser also proved the case <span class="math inline">\(r = 4\)</span> and stated a recurrence implying the general convex bound. Bollobás <span class="citation">[<a class="citation-link" href="#ref:1975:Bollobas:RelationsSubgraphs" title="Bollobás (1976), &quot;Relations between sets of complete subgraphs&quot;, Proceedings of the Fifth British Combinatorial Conference (Aberdeen, 1975), Congressus Numerantium XV">2</a>]</span> proved the stronger piecewise-linear lower envelope for all <span class="math inline">\(r \ge 3\)</span>, and Khadzhiivanov and Nikiforov <span class="citation">[<a class="citation-link" href="#ref:1978:KhadzhiivanovNikiforov:NordhausMoser" title="Khadzhiivanov and Nikiforov (1978), &quot;On the Nordhaus-Stewart-Moon-Moser inequality&quot;, Serdica 4, 344–350">4</a>]</span> proved that recurrence. The full scalloped bound was settled for <span class="math inline">\(r = 3\)</span> by Razborov <span class="citation">[<a class="citation-link" href="#ref:2008:Razborov:TrianglesGraphs" title="Razborov (2008), &quot;On the Minimal Density of Triangles in Graphs&quot;, Combinatorics, Probability and Computing 17(4), 603–618">14</a>]</span> via flag algebras, for <span class="math inline">\(r = 3, 4\)</span> by Nikiforov <span class="citation">[<a class="citation-link" href="#ref:2007:Nikiforov:CliquesGraphs" title="Nikiforov (2011), &quot;The number of cliques in graphs of given order and size&quot;, Transactions of the American Mathematical Society 363(3), 1599–1618">11</a>]</span> in a weighted formulation, and then finally for all <span class="math inline">\(r \ge 3\)</span> by Reiher <span class="citation">[<a class="citation-link" href="#ref:2016:Reiher:CliqueDensity" title="Reiher (2016), &quot;The clique density theorem&quot;, Annals of Mathematics 184(3), 683–707">15</a>]</span>.</p>
+
+<h2 id="sec:setup" data-number="1"><span class="section-number" aria-hidden="true">1</span>The setup</h2>
+
+<p>We prove the inequality in a slightly more general form with nonnegative vertex weights <span class="math inline">\(\bx = (x_v)_{v \in V_G}\)</span>. Writing <span class="math inline">\(S_j \subseteq 2^{V_G}\)</span> for the family of vertex sets inducing a <span class="math inline">\(j\)</span>-clique in <span class="math inline">\(G\)</span>, we set</p>
+
+\[{x_Q \coloneqq \prod_{v \in Q} x_v,}\allowbreak
+  {C_j = C_j(\bx) \coloneqq \sum_{Q \in S_j} x_Q,}\allowbreak
+  {\text{and}\quad b = b(\bx) \coloneqq C_1(\bx) - k}\]
+
+<p>for the weight of a clique <span class="math inline">\(Q\)</span>, the <span class="math inline">\(\bx\)</span>-weighted <span class="math inline">\(j\)</span>-clique count in <span class="math inline">\(G\)</span>, and the excess of <span class="math inline">\(C_1(\bx)\)</span> over <span class="math inline">\(k\)</span>, respectively. Note that the vertex weights absorb the divisions by <span class="math inline">\(a\)</span> and <span class="math inline">\(a^2\)</span> in <a class="xref" href="#eq:a-b-def" aria-label="Equation 1">Equation 1</a>. Unlike the original formulation, we also allow <span class="math inline">\(b = 1\)</span> so that we can argue over a compact domain, i.e., consecutive arches now share their endpoints.</p>
+
+<p>Using these, define</p>
+
+\[{F_j(\bx) \coloneqq C_j(\bx) - \tbinom{k}{j} - \tbinom{k}{j-1} b(\bx),}\allowbreak
+  {\text{and}\quad \mathcal{X} \coloneqq \{ \bx \in \mathbb{R}_{\ge 0}^{V_G} \mid 0 \le b(\bx) \le 1 \}.}\]
+
+<p>Our goal is now to show that</p>
+
+<section class="environment environment-equation" data-kind="equation" id="eq:goal" data-number="1.1">
+  <div class="equation-body">
+    <div class="equation-math">\[  \min_{\substack{\bx \in \mathcal{X} \\ F_2(\bx) = 0}} F_r(\bx) \ge 0.
+\tag{1.1}\]
+</div>
+  </div>
+</section>
+
+<p><a class="xref" href="#thm:reiher" aria-label="Theorem 1">Theorem 1</a> follows by taking <span class="math inline">\(x_v = 1/a\)</span> for every <span class="math inline">\(v \in V_G\)</span>. Since the feasible set is nonempty and compact, we may choose a minimizer <span class="math inline">\(\bx^*\)</span> maximizing <span class="math inline">\(\|\bx\|_2\)</span> among all such minimizers. To keep notation short, we write <span class="math inline">\(C_j^*\)</span>, <span class="math inline">\(F_j^*\)</span>, and <span class="math inline">\(b^*\)</span> for the corresponding quantities evaluated at <span class="math inline">\(\bx^*\)</span>.</p>
+
+<p>All we will need beyond the results of the 1970s is the local perturbation argument stated in <a class="xref" href="#fact:main" aria-label="Fact 2.1">Fact 2.1</a> and applied in <a class="xref" href="#fact:clique" aria-label="Fact 2.2">Fact 2.2</a> in <a class="xref" href="#sec:perturbation" aria-label="§2">§2</a>, which we use to rule out <span class="math inline">\(0 &lt; b^* &lt; 1\)</span> in <a class="xref" href="#sec:interior" aria-label="§3">§3</a>. This leaves the two endpoints <span class="math inline">\(b^* \in \{0, 1\}\)</span>, where the bound reduces to the Turán-density case proved by Bollobás <span class="citation">[<a class="citation-link" href="#ref:1975:Bollobas:RelationsSubgraphs" title="Bollobás (1976), &quot;Relations between sets of complete subgraphs&quot;, Proceedings of the Fifth British Combinatorial Conference (Aberdeen, 1975), Congressus Numerantium XV">2</a>]</span> and Khadzhiivanov–Nikiforov <span class="citation">[<a class="citation-link" href="#ref:1978:KhadzhiivanovNikiforov:NordhausMoser" title="Khadzhiivanov and Nikiforov (1978), &quot;On the Nordhaus-Stewart-Moon-Moser inequality&quot;, Serdica 4, 344–350">4</a>]</span>. Both bounds extend immediately to nonnegative vertex weights by considering blow-ups for rational weights and passing to the limit. Here we give a different proof in <a class="xref" href="#sec:boundary" aria-label="§4">§4</a> again using <a class="xref" href="#fact:clique" aria-label="Fact 2.2">Fact 2.2</a>.</p>
+
+<h2 id="sec:perturbation" data-number="2"><span class="section-number" aria-hidden="true">2</span>The perturbation</h2>
+
+<p>Throughout this section, let <span class="math inline">\(U \subseteq \mathbb{R}^{V_G}\)</span> be an open set, <span class="math inline">\(f\)</span> a concave function of the clique counts <span class="math inline">\(C_j\)</span>, <span class="math inline">\(g\)</span> an affine one, and <span class="math inline">\(\hat{\bx}\)</span> a minimizer of <span class="math inline">\(f\)</span> over <span class="math inline">\(\{ \bx \in U \cap \mathbb{R}_{\ge 0}^{V_G} \mid g(\bx) = 0 \}\)</span> maximizing <span class="math inline">\(\|\bx\|_2\)</span> among all such minimizers. For any two distinct vertices <span class="math inline">\(u, w \in V_G\)</span> of positive weight in <span class="math inline">\(\hat{\bx}\)</span>, vary <span class="math inline">\((x_u, x_w)\)</span> in a small neighborhood of <span class="math inline">\((\hat{x}_u, \hat{x}_w)\)</span> while keeping all other weights fixed at their values in <span class="math inline">\(\hat{\bx}\)</span>. We implicitly regard the <span class="math inline">\(C_j\)</span>, <span class="math inline">\(f\)</span>, and <span class="math inline">\(g\)</span> as functions of the chosen coordinates.</p>
+
+<section class="environment environment-fact" data-kind="fact" id="fact:main" data-number="2.1">  <header class="environment-head"><span class="environment-label">Fact&nbsp;2.1</span></header>
+  <div class="environment-body">
+    <p>If every <span class="math inline">\(C_j\)</span> is affine in some local coordinates<sup id="fnref:1"><a href="#fn:1" class="footnote" rel="footnote" role="doc-noteref">1</a></sup> for <span class="math inline">\((x_u, x_w)\)</span>, then there exists a nontrivial line segment in those coordinates centered at <span class="math inline">\(\hat{\bx}\)</span> on which <span class="math inline">\(h \coloneqq x_u^2 + x_w^2\)</span> attains its maximum at <span class="math inline">\(\hat{\bx}\)</span>.</p>
+  </div>
+</section>
+
+<section class="environment environment-proof" data-kind="proof">  <div class="environment-body">
+    <p class="proof-final-prose"><span class="environment-head proof-head"><span class="environment-label">Proof</span></span> In the chosen coordinates, <span class="math inline">\(g\)</span> is affine and vanishes at <span class="math inline">\(\hat{\bx}\)</span>, so it vanishes along some nontrivial line segment centered at <span class="math inline">\(\hat{\bx}\)</span>. Since <span class="math inline">\(\hat{x}_u, \hat{x}_w &gt; 0\)</span> and <span class="math inline">\(U\)</span> is open, we may take this segment short enough to stay in <span class="math inline">\(U \cap \mathbb{R}_{\ge 0}^{V_G}\)</span>. As <span class="math inline">\(f\)</span> is concave in the <span class="math inline">\(C_j\)</span>, it is concave along the segment and attains its minimum at the midpoint, so it is constant on the segment. Every point of the segment is therefore a minimizer, so by our choice of <span class="math inline">\(\hat{\bx}\)</span> the squared norm <span class="math inline">\(\|\bx\|_2^2\)</span> attains its maximum on the segment at the midpoint. Since the other weights are fixed, so does <span class="math inline">\(h\)</span>.<span class="proof-qed" role="img" aria-label="End of proof"></span></p>
+  </div>
+</section>
+
+<section class="environment environment-fact" data-kind="fact" id="fact:clique" data-number="2.2">  <header class="environment-head"><span class="environment-label">Fact&nbsp;2.2</span></header>
+  <div class="environment-body">
+    <p>The positive-weight vertices of <span class="math inline">\(\hat{\bx}\)</span> form a uniformly weighted clique.</p>
+  </div>
+</section>
+
+<section class="environment environment-proof" data-kind="proof">  <div class="environment-body">
+    <p><span class="environment-head proof-head"><span class="environment-label">Proof</span></span> First, applying <a class="xref" href="#fact:main" aria-label="Fact 2.1">Fact 2.1</a> in the original coordinates <span class="math inline">\((x_u, x_w)\)</span> shows that any two vertices of positive weight are adjacent. If <span class="math inline">\(u\)</span> and <span class="math inline">\(w\)</span> were not adjacent, no clique would contain both, so every <span class="math inline">\(C_j\)</span> would be affine in <span class="math inline">\((x_u, x_w)\)</span>. But in these coordinates <span class="math inline">\(h = x_u^2 + x_w^2\)</span> is strictly convex and hence cannot attain its maximum at the midpoint of a nontrivial line segment.</p>
+
+    <p class="proof-final-prose">Second, suppose that two positive weights are unequal, say <span class="math inline">\(\hat{x}_u &gt; \hat{x}_w\)</span>. We may then use the local coordinates <span class="math inline">\((s, p) \coloneqq (x_u + x_w, x_u x_w)\)</span>, i.e., the total vertex weight and the edge weight of <span class="math inline">\(uw\)</span>.<sup id="fnref:2"><a href="#fn:2" class="footnote" rel="footnote" role="doc-noteref">2</a></sup> Since the vertices of positive weight form a clique, each <span class="math inline">\(C_j\)</span> is the <span class="math inline">\(j\)</span>th elementary symmetric polynomial in their weights. Thus every <span class="math inline">\(C_j\)</span> is symmetric and multiaffine in <span class="math inline">\(x_u, x_w\)</span>, hence affine in <span class="math inline">\((s, p)\)</span>. By <a class="xref" href="#fact:main" aria-label="Fact 2.1">Fact 2.1</a>, <span class="math inline">\(h = x_u^2 + x_w^2 = s^2 - 2p\)</span> must therefore have a local maximum along some line through <span class="math inline">\(\hat{\bx}\)</span>. This is impossible, as <span class="math inline">\(h\)</span> is strictly convex along every line on which <span class="math inline">\(s\)</span> varies and strictly monotone along every line on which <span class="math inline">\(s\)</span> is constant. Thus all positive weights are equal.<span class="proof-qed" role="img" aria-label="End of proof"></span></p>
+  </div>
+</section>
+
+<h2 id="sec:interior" data-number="3"><span class="section-number" aria-hidden="true">3</span>The interior</h2>
+
+<p>Suppose that <span class="math inline">\(0 &lt; b^* &lt; 1\)</span>. Apply <a class="xref" href="#fact:clique" aria-label="Fact 2.2">Fact 2.2</a> to <span class="math inline">\(U \coloneqq \{ \bx \in \mathbb{R}^{V_G} \mid 0 &lt; b(\bx) &lt; 1 \}\)</span>, <span class="math inline">\(f = F_r\)</span>, <span class="math inline">\(g = F_2\)</span>, and <span class="math inline">\(\hat{\bx} = \bx^*\)</span>. Since <span class="math inline">\(\bx^* \in U\)</span> and <span class="math inline">\(U \cap \mathbb{R}_{\ge 0}^{V_G} \subseteq \mathcal{X}\)</span>, restricting to <span class="math inline">\(U\)</span> preserves both minimality and maximal norm. The vertices of positive weight therefore form an <span class="math inline">\(m\)</span>-clique for <span class="math inline">\(m \coloneqq | \operatorname{supp} \bx^* |\)</span>, each carrying weight <span class="math inline">\(C_1^* / m = (k + b^*) / m\)</span>. It follows that</p>
+
+\[C_2^*
+  = \binom{m}{2} \left(\frac{k + b^*}{m}\right)^2\]
+
+<p>and substituting this into the constraint <span class="math inline">\(F_2^* = 0\)</span> and solving for <span class="math inline">\(m\)</span> yields</p>
+
+\[m = \frac{(k + b^*)^2}{k + (b^*)^2}.\]
+
+<p>Since <span class="math inline">\(0 &lt; b^* &lt; 1\)</span>, we have <span class="math inline">\((b^*)^2 &lt; b^*\)</span>. On the other hand, strict Cauchy–Schwarz applied to <span class="math inline">\((1, \dots, 1, b^*)\)</span> and <span class="math inline">\((1, \dots, 1)\)</span> in <span class="math inline">\(\mathbb{R}^{k+1}\)</span> gives <span class="math inline">\((k + b^*)^2 &lt; (k + 1)(k + (b^*)^2)\)</span>. Taken together, we get</p>
+
+<p>\[k &lt; k + b^* = (k + b^*)^2 / (k + b^*) &lt; m &lt; k+1,\]
+
+a contradiction since <span class="math inline">\(m\)</span> is an integer.</p>
+
+<h2 id="sec:boundary" data-number="4"><span class="section-number" aria-hidden="true">4</span>The boundary</h2>
+
+<p>We are left with the boundary cases <span class="math inline">\(b^* \in \{0, 1\}\)</span>, that is <span class="math inline">\(N \coloneqq C_1^* \in \{k, k+1\}\)</span>. By Pascal’s identity, the constraint and goal reduce to</p>
+
+\[{C_2^* = \tbinom{N}{2}}\allowbreak
+  {\quad\text{and}\quad C_r^* \ge \tbinom{N}{r}.}\]
+
+<p>This is precisely where the classical convex bound is tight. For <span class="math inline">\(q \in \mathbb{R}\)</span>, put</p>
+
+\[P_N(q) \coloneqq \frac{N^r}{r!} \prod_{i=1}^{r-1} \max\{1-iq,0\}.\]
+
+<p>Note that <span class="math inline">\(P_N\)</span> is convex and <span class="math inline">\(P_N(1/m) = \binom{m}{r}(N/m)^r\)</span> for every positive integer <span class="math inline">\(m\)</span>. For <span class="math inline">\(q &lt; 1/(r-1)\)</span>, every term in its second derivative is nonnegative, since we differentiate two distinct decreasing linear factors. At <span class="math inline">\(q = 1/(r-1)\)</span> the slope jumps up to zero and stays there.</p>
+
+<section class="environment environment-lemma" data-kind="lemma" id="lem:convex" data-number="4.1">  <header class="environment-head"><span class="environment-label">Lemma&nbsp;4.1</span></header>
+  <div class="environment-body">
+    <p>For every <span class="math inline">\(\bx \in \mathbb{R}_{\ge 0}^{V_G}\)</span> with <span class="math inline">\(C_1(\bx) = N\)</span>, we have</p>
+
+\[\Delta(\bx) \coloneqq C_r(\bx) - P_N\left(1-\frac{2C_2(\bx)}{N^2}\right) \ge 0.\]
+  </div>
+</section>
+
+<section class="environment environment-proof" data-kind="proof">  <div class="environment-body">
+    <p class="proof-final-prose"><span class="environment-head proof-head"><span class="environment-label">Proof</span></span> Apply <a class="xref" href="#fact:clique" aria-label="Fact 2.2">Fact 2.2</a> to <span class="math inline">\(U = \mathbb{R}^{V_G}\)</span>, <span class="math inline">\(f = \Delta\)</span>, <span class="math inline">\(g = C_1 - N\)</span>, and a corresponding <span class="math inline">\(\hat{\bx}\)</span> (which exists by compactness). By convexity of <span class="math inline">\(P_N\)</span>, <span class="math inline">\(\Delta\)</span> is concave in <span class="math inline">\(C_2\)</span> and <span class="math inline">\(C_r\)</span>. The support of <span class="math inline">\(\hat{\bx}\)</span> is therefore again an <span class="math inline">\(m\)</span>-clique with all weights equal to <span class="math inline">\(N/m\)</span>. But then <span class="math inline">\(1-2C_2(\hat{\bx})/N^2 = 1/m\)</span> and <span class="math inline">\(C_r(\hat{\bx}) = P_N(1/m)\)</span>, so <span class="math inline">\(\Delta(\hat{\bx}) = 0\)</span>.<span class="proof-qed" role="img" aria-label="End of proof"></span></p>
+  </div>
+</section>
+
+<p>Applying <a class="xref" href="#lem:convex" aria-label="Lemma 4.1">Lemma 4.1</a> to <span class="math inline">\(\bx^*\)</span> gives</p>
+
+\[{0 \le \Delta(\bx^*) = C_r^* - P_N(1/N)}\allowbreak
+  {= C_r^* - \binom{N}{r} = F_r^*.}\]
+
+<p>By minimality, <span class="math inline">\(F_r(\bx) \ge 0\)</span> for every <span class="math inline">\(\bx \in \mathcal{X}\)</span> with <span class="math inline">\(F_2(\bx) = 0\)</span>.</p>
+
+<h2 id="sec:outlook" data-number="5"><span class="section-number" aria-hidden="true">5</span>How far does the argument go?</h2>
+
+<p>The proof is essentially a Motzkin–Straus argument <span class="citation">[<a class="citation-link" href="#ref:1965:MotzkinStraus:MaximaTuran" title="Motzkin and Straus (1965), &quot;Maxima for Graphs and a New Proof of a Theorem of Turán&quot;, Canadian Journal of Mathematics 17, 533–540">10</a>]</span> with one extra trick. Motzkin–Straus fixes the total weight <span class="math inline">\(C_1 = 1\)</span> and maximizes <span class="math inline">\(C_2\)</span>; running the same fixed-<span class="math inline">\(C_1\)</span> argument on arbitrary linear combinations of clique counts recovers the theorem of Bollobás <span class="citation">[<a class="citation-link" href="#ref:1975:Bollobas:RelationsSubgraphs" title="Bollobás (1976), &quot;Relations between sets of complete subgraphs&quot;, Proceedings of the Fifth British Combinatorial Conference (Aberdeen, 1975), Congressus Numerantium XV">2</a>]</span> and Schelp and Thomason <span class="citation">[<a class="citation-link" href="#ref:1998:SchelpThomason:EmptySubgraphs" title="Schelp and Thomason (1998), &quot;A Remark on the Number of Complete and Empty Subgraphs&quot;, Combinatorics Probability Computing 7(2), 217–219">16</a>]</span> that linear inequalities between clique densities need only be checked on complete graphs (see Zhao <span class="citation">[<a class="citation-link" href="#ref:2023:Zhao:CombinatoricsRandomness" title="Zhao (2023), &quot;Graph theory and additive combinatorics. Exploring structure and randomness&quot;, Cambridge University Press">18</a>, Lemma 5.4.3 and Theorem 5.4.4]</span>). Since <span class="math inline">\(P_N\)</span> is the supremum of its supporting lines, that already yields <a class="xref" href="#lem:convex" aria-label="Lemma 4.1">Lemma 4.1</a>. What seems to be new here is trading the fixed-<span class="math inline">\(C_1\)</span> constraint for <span class="math inline">\(F_2 = 0\)</span>: by measuring vertex weights in units of a large part and letting <span class="math inline">\(C_1 = k + b\)</span> vary, we keep a single affine constraint so the same two perturbations still apply, but now they capture the concave arches between Turán densities.</p>
+
+<p>Because <a class="xref" href="#fact:clique" aria-label="Fact 2.2">Fact 2.2</a> applies to any concave <span class="math inline">\(f\)</span> and any affine <span class="math inline">\(g\)</span> in the clique counts <span class="math inline">\(C_j\)</span>, several generalizations follow along the same lines. For fixed <span class="math inline">\(G\)</span> and <span class="math inline">\(k\)</span>, the minimum of <em>any</em> linear combination of clique counts subject to <span class="math inline">\(F_2 = 0\)</span> and <span class="math inline">\(0 \le b \le 1\)</span> is attained at an endpoint <span class="math inline">\(b \in \{0, 1\}\)</span> whenever the feasible set is nonempty. On the constraint side, replacing <span class="math inline">\(F_2 = 0\)</span> by <span class="math inline">\(F_s = 0\)</span> yields the higher-order clique density theorem <span class="citation">[<a class="citation-link" href="#ref:2026:LiEtAl:CliqueDensity" title="Li, Liu, and Zhang (2026), &quot;A Higher-Order Clique Density Theorem&quot;, arXiv:2607.06545v1">6</a>, <a class="citation-link" href="#ref:2026:MaEtAl:CliqueDensities" title="Ma, Wang, and Zhu (2026), &quot;On clique-to-clique densities&quot;, arXiv:2606.31967v1">8</a>]</span> for <span class="math inline">\(2 &lt; s &lt; r\)</span>. Prescribing two clique counts <span class="math inline">\(C_d\)</span> and <span class="math inline">\(C_s\)</span> for <span class="math inline">\(1 \le d &lt; s &lt; r\)</span> (studied for <span class="math inline">\(d = 2\)</span> by Blekherman and Raymond <span class="citation">[<a class="citation-link" href="#ref:2026:BlekhermanRaymond:BoundaryProfile" title="Blekherman and Raymond (2026), &quot;The lower boundary of the $\{K_2,K_{p},K_{q}\}$-profile&quot;, arXiv:2611.16140v1">1</a>]</span>) likewise reduces the interior to the endpoints <span class="math inline">\(b \in \{0, 1\}\)</span> once we use <span class="math inline">\(F_d = 0\)</span> in place of <span class="math inline">\(b = C_1 - k\)</span> to eliminate <span class="math inline">\(b\)</span>, though the endpoints themselves then require a separate argument for <span class="math inline">\(d \ge 2\)</span>.</p>
+
+<p>A slightly less obvious consequence is a direct reduction of <span class="math inline">\(r\)</span>-clique stability to triangles. Applying the endpoint argument to <span class="math inline">\(F_r - c_{k,r} F_3\)</span> for <span class="math inline">\(r \ge 4\)</span> and <span class="math inline">\(k \ge r-1\)</span>, where</p>
+
+<p>\[c_{k,r} \coloneqq \frac{3}{r(r-2)}\tbinom{k-2}{r-3},\]
+
+and checking the two endpoints via the Moon–Moser recurrence <span class="citation">[<a class="citation-link" href="#ref:1978:KhadzhiivanovNikiforov:NordhausMoser" title="Khadzhiivanov and Nikiforov (1978), &quot;On the Nordhaus-Stewart-Moon-Moser inequality&quot;, Serdica 4, 344–350">4</a>, <a class="citation-link" href="#ref:1962:MoonMoser:Turan" title="Moon and Moser (1962), &quot;On a problem of Turán&quot;, Publications of the Mathematical Institute of the Hungarian Academy of Sciences, Series A 7, 283–286">9</a>]</span> gives <span class="math inline">\(F_r \ge c_{k,r} F_3\)</span> across the entire arch. At and above the Turán threshold, this reduces equality and stability for <span class="math inline">\(r\)</span>-cliques <span class="citation">[<a class="citation-link" href="#ref:2019:KimEtAl:AsymptoticClique" title="Kim et al. (2020), &quot;Asymptotic structure for the clique density theorem&quot;, Discrete Analysis 2020(19)">5</a>]</span> to the triangle case <span class="citation">[<a class="citation-link" href="#ref:2012:PikhurkoRazborov:AsymptoticTriangles" title="Pikhurko and Razborov (2017), &quot;Asymptotic Structure of Graphs with the Minimum Number of Triangles&quot;, Combinatorics, Probability and Computing 26(1), 138–160">13</a>]</span>.</p>
+<div class="footnotes" role="doc-endnotes">
+  <ol role="list">
+    <li id="fn:1" data-number="1">
+      <p>For the combinatorialists who, like me, had to look up what precisely “local coordinates” formally means: a homeomorphism from an open neighborhood of the point onto an open subset of <span class="math inline">\(\mathbb{R}^2\)</span>.&nbsp;<a href="#fnref:1" class="reversefootnote" role="doc-backlink" aria-label="Back to footnote 1 in the text"><svg class="footnote-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4 2 8l4 4M2 8h8a4 4 0 0 0 4-4V3"></path></svg></a></p>
+    </li>
+    <li id="fn:2" data-number="2">
+      <p>These are indeed local coordinates. The discriminant <span class="math inline">\(s^2 - 4p = (x_u - x_w)^2\)</span> of <span class="math inline">\(t^2 - st + p\)</span> is strictly positive at <span class="math inline">\(\hat{\bx}\)</span>, so the two roots, taken in decreasing order, give a continuous local inverse.&nbsp;<a href="#fnref:2" class="reversefootnote" role="doc-backlink" aria-label="Back to footnote 2 in the text"><svg class="footnote-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4 2 8l4 4M2 8h8a4 4 0 0 0 4-4V3"></path></svg></a></p>
+    </li>
+  </ol>
+</div>
+<section class="references" id="references" aria-labelledby="references-heading">
+  <h2 id="references-heading" class="references-heading">References</h2>
+  <ol class="references-list">
+    <li id="ref:2026:BlekhermanRaymond:BoundaryProfile" class="reference-entry" data-key="2026:BlekhermanRaymond:BoundaryProfile"><span class="reference-label">[1]</span><span class="reference-body">Grigoriy Blekherman and Annie Raymond. <span class="reference-title">The lower boundary of the <span class="math inline">\(\{K_2,K_{p},K_{q}\}\)</span>-profile</span>. Preprint, <a href="https://arxiv.org/abs/2611.16140v1" aria-label="arXiv: 2611.16140v1">arXiv:<span class="reference-id">2611.16140v<span class="link-tail">1<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a> (2026).</span></li>
+    <li id="ref:1975:Bollobas:RelationsSubgraphs" class="reference-entry" data-key="1975:Bollobas:RelationsSubgraphs"><span class="reference-label">[2]</span><span class="reference-body">Béla Bollobás. <span class="reference-title">Relations between sets of complete subgraphs</span>. In <em class="reference-venue">Proceedings of the Fifth British Combinatorial Conference (Aberdeen, 1975), Congressus Numerantium XV</em>, pp. 79–84 (1976). <span class="reference-links"><a href="https://zbmath.org/0325.05118" aria-label="zbMATH: 0325.05118">zbMATH: <span class="reference-id">0325.0511<span class="link-tail">8<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a></span></span></li>
+    <li id="ref:1959:Goodman:AcquaintancesStrangers" class="reference-entry" data-key="1959:Goodman:AcquaintancesStrangers"><span class="reference-label">[3]</span><span class="reference-body">A. W. Goodman. <span class="reference-title">On Sets of Acquaintances and Strangers at any Party</span>. <em class="reference-venue">The American Mathematical Monthly</em> <span class="reference-volume">66</span>(9) (1959), 778–783. <span class="reference-links"><a href="https://doi.org/10.1080/00029890.1959.11989408" aria-label="DOI: 10.1080/00029890.1959.11989408">DOI: <span class="reference-id">10.1080/00029890.1959.1198940<span class="link-tail">8<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a></span></span></li>
+    <li id="ref:1978:KhadzhiivanovNikiforov:NordhausMoser" class="reference-entry" data-key="1978:KhadzhiivanovNikiforov:NordhausMoser"><span class="reference-label">[4]</span><span class="reference-body">Nikolaj G. Khadzhiivanov and Vladimir S. Nikiforov. <span class="reference-title">On the Nordhaus-Stewart-Moon-Moser inequality</span>. <em class="reference-venue">Serdica</em> <span class="reference-volume">4</span> (1978), 344–350. <span class="reference-links"><a href="https://zbmath.org/0475.05051" aria-label="zbMATH: 0475.05051">zbMATH: <span class="reference-id">0475.0505<span class="link-tail">1<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a></span></span></li>
+    <li id="ref:2019:KimEtAl:AsymptoticClique" class="reference-entry" data-key="2019:KimEtAl:AsymptoticClique"><span class="reference-label">[5]</span><span class="reference-body">Jaehoon Kim, Hong Liu, Oleg Pikhurko, and Maryam Sharifzadeh. <span class="reference-title">Asymptotic structure for the clique density theorem</span>. <em class="reference-venue">Discrete Analysis</em> <span class="reference-volume">2020</span>(19) (2020), Art. 19. <span class="reference-links"><a href="https://doi.org/10.19086/da.18559" aria-label="DOI: 10.19086/da.18559">DOI: <span class="reference-id">10.19086/da.1855<span class="link-tail">9<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a> <span class="reference-link-sep" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/1906.05942" aria-label="arXiv: 1906.05942">arXiv: <span class="reference-id">1906.0594<span class="link-tail">2<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a></span></span></li>
+    <li id="ref:2026:LiEtAl:CliqueDensity" class="reference-entry" data-key="2026:LiEtAl:CliqueDensity"><span class="reference-label">[6]</span><span class="reference-body">Heng Li, Hong Liu, and Yixiao Zhang. <span class="reference-title">A Higher-Order Clique Density Theorem</span>. Preprint, <a href="https://arxiv.org/abs/2607.06545v1" aria-label="arXiv: 2607.06545v1">arXiv:<span class="reference-id">2607.06545v<span class="link-tail">1<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a> (2026).</span></li>
+    <li id="ref:1983:LovaszSimonovits:SubgraphsGraph" class="reference-entry" data-key="1983:LovaszSimonovits:SubgraphsGraph"><span class="reference-label">[7]</span><span class="reference-body">László Lovász and Miklós Simonovits. <span class="reference-title">On the number of complete subgraphs of a graph II</span>. In <em class="reference-venue">Studies in Pure Mathematics: To the Memory of Paul Turán</em>, pp. 459–495 (1983). <span class="reference-links"><a href="https://doi.org/10.1007/978-3-0348-5438-2_41" aria-label="DOI: 10.1007/978-3-0348-5438-2_41">DOI: <span class="reference-id">10.1007/978-3-0348-5438-2_4<span class="link-tail">1<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a></span></span></li>
+    <li id="ref:2026:MaEtAl:CliqueDensities" class="reference-entry" data-key="2026:MaEtAl:CliqueDensities"><span class="reference-label">[8]</span><span class="reference-body">Jie Ma, Tianhen Wang, and Tianming Zhu. <span class="reference-title">On clique-to-clique densities</span>. Preprint, <a href="https://arxiv.org/abs/2606.31967v1" aria-label="arXiv: 2606.31967v1">arXiv:<span class="reference-id">2606.31967v<span class="link-tail">1<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a> (2026).</span></li>
+    <li id="ref:1962:MoonMoser:Turan" class="reference-entry" data-key="1962:MoonMoser:Turan"><span class="reference-label">[9]</span><span class="reference-body">J. W. Moon and L. Moser. <span class="reference-title">On a problem of Turán</span>. <em class="reference-venue">Publications of the Mathematical Institute of the Hungarian Academy of Sciences, Series A</em> <span class="reference-volume">7</span> (1962), 283–286. <span class="reference-links"><a href="https://zbmath.org/0114.01206" aria-label="zbMATH: 0114.01206">zbMATH: <span class="reference-id">0114.0120<span class="link-tail">6<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a></span></span></li>
+    <li id="ref:1965:MotzkinStraus:MaximaTuran" class="reference-entry" data-key="1965:MotzkinStraus:MaximaTuran"><span class="reference-label">[10]</span><span class="reference-body">T. S. Motzkin and E. G. Straus. <span class="reference-title">Maxima for Graphs and a New Proof of a Theorem of Turán</span>. <em class="reference-venue">Canadian Journal of Mathematics</em> <span class="reference-volume">17</span> (1965), 533–540. <span class="reference-links"><a href="https://doi.org/10.4153/CJM-1965-053-6" aria-label="DOI: 10.4153/CJM-1965-053-6">DOI: <span class="reference-id">10.4153/CJM-1965-053-<span class="link-tail">6<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a></span></span></li>
+    <li id="ref:2007:Nikiforov:CliquesGraphs" class="reference-entry" data-key="2007:Nikiforov:CliquesGraphs"><span class="reference-label">[11]</span><span class="reference-body">Vladimir Nikiforov. <span class="reference-title">The number of cliques in graphs of given order and size</span>. <em class="reference-venue">Transactions of the American Mathematical Society</em> <span class="reference-volume">363</span>(3) (2011), 1599–1618. <span class="reference-links"><a href="https://doi.org/10.1090/s0002-9947-2010-05189-x" aria-label="DOI: 10.1090/s0002-9947-2010-05189-x">DOI: <span class="reference-id">10.1090/s0002-9947-2010-05189-<span class="link-tail">x<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a> <span class="reference-link-sep" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/0710.2305" aria-label="arXiv: 0710.2305">arXiv: <span class="reference-id">0710.230<span class="link-tail">5<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a></span></span></li>
+    <li id="ref:1963:NordhausStewart:TrianglesGraph" class="reference-entry" data-key="1963:NordhausStewart:TrianglesGraph"><span class="reference-label">[12]</span><span class="reference-body">E. A. Nordhaus and B. M. Stewart. <span class="reference-title">Triangles in an Ordinary Graph</span>. <em class="reference-venue">Canadian Journal of Mathematics</em> <span class="reference-volume">15</span> (1963), 33–41. <span class="reference-links"><a href="https://doi.org/10.4153/CJM-1963-004-7" aria-label="DOI: 10.4153/CJM-1963-004-7">DOI: <span class="reference-id">10.4153/CJM-1963-004-<span class="link-tail">7<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a></span></span></li>
+    <li id="ref:2012:PikhurkoRazborov:AsymptoticTriangles" class="reference-entry" data-key="2012:PikhurkoRazborov:AsymptoticTriangles"><span class="reference-label">[13]</span><span class="reference-body">Oleg Pikhurko and Alexander A. Razborov. <span class="reference-title">Asymptotic Structure of Graphs with the Minimum Number of Triangles</span>. <em class="reference-venue">Combinatorics, Probability and Computing</em> <span class="reference-volume">26</span>(1) (2017), 138–160. <span class="reference-links"><a href="https://doi.org/10.1017/S0963548316000110" aria-label="DOI: 10.1017/S0963548316000110">DOI: <span class="reference-id">10.1017/S096354831600011<span class="link-tail">0<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a> <span class="reference-link-sep" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/1204.2846" aria-label="arXiv: 1204.2846">arXiv: <span class="reference-id">1204.284<span class="link-tail">6<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a></span></span></li>
+    <li id="ref:2008:Razborov:TrianglesGraphs" class="reference-entry" data-key="2008:Razborov:TrianglesGraphs"><span class="reference-label">[14]</span><span class="reference-body">Alexander A. Razborov. <span class="reference-title">On the Minimal Density of Triangles in Graphs</span>. <em class="reference-venue">Combinatorics, Probability and Computing</em> <span class="reference-volume">17</span>(4) (2008), 603–618. <span class="reference-links"><a href="https://doi.org/10.1017/S0963548308009085" aria-label="DOI: 10.1017/S0963548308009085">DOI: <span class="reference-id">10.1017/S096354830800908<span class="link-tail">5<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a></span></span></li>
+    <li id="ref:2016:Reiher:CliqueDensity" class="reference-entry" data-key="2016:Reiher:CliqueDensity"><span class="reference-label">[15]</span><span class="reference-body">Christian Reiher. <span class="reference-title">The clique density theorem</span>. <em class="reference-venue">Annals of Mathematics</em> <span class="reference-volume">184</span>(3) (2016), 683–707. <span class="reference-links"><a href="https://doi.org/10.4007/annals.2016.184.3.1" aria-label="DOI: 10.4007/annals.2016.184.3.1">DOI: <span class="reference-id">10.4007/annals.2016.184.3.<span class="link-tail">1<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a> <span class="reference-link-sep" aria-hidden="true">·</span> <a href="https://arxiv.org/abs/1212.2454" aria-label="arXiv: 1212.2454">arXiv: <span class="reference-id">1212.245<span class="link-tail">4<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a></span></span></li>
+    <li id="ref:1998:SchelpThomason:EmptySubgraphs" class="reference-entry" data-key="1998:SchelpThomason:EmptySubgraphs"><span class="reference-label">[16]</span><span class="reference-body">R. H. Schelp and Andrew Thomason. <span class="reference-title">A Remark on the Number of Complete and Empty Subgraphs</span>. <em class="reference-venue">Combinatorics Probability Computing</em> <span class="reference-volume">7</span>(2) (1998), 217–219. <span class="reference-links"><a href="https://doi.org/10.1017/S0963548397003234" aria-label="DOI: 10.1017/S0963548397003234">DOI: <span class="reference-id">10.1017/S096354839700323<span class="link-tail">4<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a></span></span></li>
+    <li id="ref:1941:Turan:ExtremalGraph" class="reference-entry" data-key="1941:Turan:ExtremalGraph"><span class="reference-label">[17]</span><span class="reference-body">Pál Turán. <span class="reference-title">On an extremal problem in graph theory</span>. <em class="reference-venue">Matematikai és Fizikai Lapok</em> <span class="reference-volume">48</span> (1941), 436–452.</span></li>
+    <li id="ref:2023:Zhao:CombinatoricsRandomness" class="reference-entry" data-key="2023:Zhao:CombinatoricsRandomness"><span class="reference-label">[18]</span><span class="reference-body">Yufei Zhao. <cite class="reference-title">Graph theory and additive combinatorics. Exploring structure and randomness</cite>. Cambridge University Press, 2023. <span class="reference-links"><a href="https://doi.org/10.1017/9781009310956" aria-label="DOI: 10.1017/9781009310956">DOI: <span class="reference-id">10.1017/978100931095<span class="link-tail">6<svg class="link-arrow external-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l8-8M4 4h8v8"></path></svg></span></span></a></span></span></li>
+  </ol>
+</section>
+
+    </div>
+    
+  </div>
+
+  <footer class="post-footer site-shell">
+    <a href="/appendix/"><span class="link-tail"><svg class="link-arrow link-arrow-leading" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 8H3m5-5L3 8l5 5"></path></svg>A</span>ll Appendix notes</a>
+  </footer>
+  <dialog id="post-citation" class="citation-dialog" aria-label="Cite this post">
+  <div class="citation-controls">
+    <fieldset class="citation-formats">
+      <legend>Citation format</legend>
+      
+        <label><input type="radio" name="citation-format" value="bibtex" checked=""><span>BibTeX</span></label>
+      
+        <label><input type="radio" name="citation-format" value="biblatex"><span>BibLaTeX</span></label>
+      
+        <label><input type="radio" name="citation-format" value="ris"><span>RIS</span></label>
+      
+        <label><input type="radio" name="citation-format" value="mla"><span>MLA</span></label>
+      
+        <label><input type="radio" name="citation-format" value="apa"><span>APA</span></label>
+      
+        <label><input type="radio" name="citation-format" value="chicago"><span>Chicago</span></label>
+      
+        <label><input type="radio" name="citation-format" value="vancouver"><span>Vancouver</span></label>
+      
+        <label><input type="radio" name="citation-format" value="harvard"><span>Harvard</span></label>
+      
+    </fieldset>
+    <form method="dialog"><button class="citation-close" aria-label="Close citation dialog" title="Close"><svg class="citation-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"></path></svg>
+</button></form>
+  </div>
+  <div class="citation-field">
+    <textarea class="citation-code" readonly="" spellcheck="false" aria-label="BibTeX citation" rows="12">@misc{spiegel20261221-a-short-proof-of-reihers-clique-theorem,
+  author = {Christoph Spiegel},
+  title = {{When AI makes a proof shorter}},
+  year = {2026},
+  month = dec,
+  date = {2026-12-21},
+  howpublished = {Blog post on \emph{Appendix}},
+  url = {https://christophspiegel.berlin/appendix/2026/a-short-proof-of-reihers-clique-theorem/}
+}
+</textarea>
+    <div class="citation-rendered" tabindex="0" role="region" aria-label="Formatted citation" hidden=""></div>
+    <button type="button" class="citation-copy" aria-label="Copy citation" title="Copy citation"><svg class="citation-icon citation-copy-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg>
+<svg class="citation-icon citation-copied-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"></path></svg>
+</button>
+  </div>
+  <p class="citation-status" role="status"></p>
+  
+    <template data-citation-format="bibtex" data-label="BibTeX" data-path="/appendix/citations/spiegel20261221-a-short-proof-of-reihers-clique-theorem.bib" data-filename="spiegel20261221-a-short-proof-of-reihers-clique-theorem.bib">@misc{spiegel20261221-a-short-proof-of-reihers-clique-theorem,
+  author = {Christoph Spiegel},
+  title = {{When AI makes a proof shorter}},
+  year = {2026},
+  month = dec,
+  date = {2026-12-21},
+  howpublished = {Blog post on \emph{Appendix}},
+  url = {https://christophspiegel.berlin/appendix/2026/a-short-proof-of-reihers-clique-theorem/}
+}
+</template>
+    
+  
+    <template data-citation-format="biblatex" data-label="BibLaTeX" data-path="/appendix/citations/spiegel20261221-a-short-proof-of-reihers-clique-theorem.biblatex.bib" data-filename="spiegel20261221-a-short-proof-of-reihers-clique-theorem.biblatex.bib">@online{spiegel20261221-a-short-proof-of-reihers-clique-theorem,
+  author = {Christoph Spiegel},
+  title = {{When AI makes a proof shorter}},
+  date = {2026-12-21},
+  note = {Blog post on \emph{Appendix}},
+  url = {https://christophspiegel.berlin/appendix/2026/a-short-proof-of-reihers-clique-theorem/}
+}
+</template>
+    
+  
+    <template data-citation-format="ris" data-label="RIS" data-path="/appendix/citations/spiegel20261221-a-short-proof-of-reihers-clique-theorem.ris" data-filename="spiegel20261221-a-short-proof-of-reihers-clique-theorem.ris">TY  - BLOG
+AU  - Spiegel, Christoph
+TI  - When AI makes a proof shorter
+T2  - Appendix
+PY  - 2026
+DA  - 2026/12/21
+UR  - https://christophspiegel.berlin/appendix/2026/a-short-proof-of-reihers-clique-theorem/
+N1  - Blog post on Appendix
+ER  - 
+</template>
+    
+  
+    <template data-citation-format="mla" data-label="MLA" data-filename="spiegel20261221-a-short-proof-of-reihers-clique-theorem.mla.txt">Spiegel, Christoph. “When AI Makes a Proof Shorter.” Appendix, 21 Dec. 2026, https://christophspiegel.berlin/appendix/2026/a-short-proof-of-reihers-clique-theorem/.
+</template>
+    <template data-citation-rendered="mla">Spiegel, Christoph. “When AI Makes a Proof Shorter.” <i>Appendix</i>, 21 Dec. 2026, https://christophspiegel.berlin/appendix/2026/a-short-proof-of-reihers-clique-theorem/.</template>
+  
+    <template data-citation-format="apa" data-label="APA" data-filename="spiegel20261221-a-short-proof-of-reihers-clique-theorem.apa.txt">Spiegel, C. (2026, December 21). When AI makes a proof shorter. Appendix. https://christophspiegel.berlin/appendix/2026/a-short-proof-of-reihers-clique-theorem/
+</template>
+    <template data-citation-rendered="apa">Spiegel, C. (2026, December 21). When AI makes a proof shorter. <i>Appendix</i>. https://christophspiegel.berlin/appendix/2026/a-short-proof-of-reihers-clique-theorem/</template>
+  
+    <template data-citation-format="chicago" data-label="Chicago" data-filename="spiegel20261221-a-short-proof-of-reihers-clique-theorem.chicago.txt">Spiegel, Christoph. “When AI Makes a Proof Shorter.” Appendix, December 21, 2026. https://christophspiegel.berlin/appendix/2026/a-short-proof-of-reihers-clique-theorem/.
+</template>
+    <template data-citation-rendered="chicago">Spiegel, Christoph. “When AI Makes a Proof Shorter.” <i>Appendix</i>, December 21, 2026. https://christophspiegel.berlin/appendix/2026/a-short-proof-of-reihers-clique-theorem/.</template>
+  
+    <template data-citation-format="vancouver" data-label="Vancouver" data-filename="spiegel20261221-a-short-proof-of-reihers-clique-theorem.vancouver.txt">Spiegel C. When AI makes a proof shorter. Appendix [Internet]. 2026 Dec 21 [cited __APPENDIX_ACCESS_DATE__]. Available from: https://christophspiegel.berlin/appendix/2026/a-short-proof-of-reihers-clique-theorem/
+</template>
+    <template data-citation-rendered="vancouver">Spiegel C. When AI makes a proof shorter. Appendix [Internet]. 2026 Dec 21 [cited __APPENDIX_ACCESS_DATE__]. Available from: https://christophspiegel.berlin/appendix/2026/a-short-proof-of-reihers-clique-theorem/</template>
+  
+    <template data-citation-format="harvard" data-label="Harvard" data-filename="spiegel20261221-a-short-proof-of-reihers-clique-theorem.harvard.txt">Spiegel, C. (2026) ‘When AI makes a proof shorter’, Appendix, 21 December. Available at: https://christophspiegel.berlin/appendix/2026/a-short-proof-of-reihers-clique-theorem/ (Accessed: __APPENDIX_ACCESS_DATE__).
+</template>
+    <template data-citation-rendered="harvard">Spiegel, C. (2026) ‘When AI makes a proof shorter’, <i>Appendix</i>, 21 December. Available at: https://christophspiegel.berlin/appendix/2026/a-short-proof-of-reihers-clique-theorem/ (Accessed: __APPENDIX_ACCESS_DATE__).</template>
+  
+</dialog>
+
+</article>
+
+    </main>
+    <footer class="site-footer">
+  <div class="site-shell site-footer-inner">
+    <nav aria-label="Footer">
+      <a href="/impressum.html">Legal notice</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/appendix/feed.xml">Appendix RSS</a>
+    </nav>
+    <fieldset class="theme-switch" hidden="">
+      <legend>Color theme</legend>
+      <input type="radio" name="theme" id="theme-light" value="light">
+      <label for="theme-light">Light</label>
+      <input type="radio" name="theme" id="theme-dark" value="dark">
+      <label for="theme-dark">Dark</label>
+      <input type="radio" name="theme" id="theme-auto" value="auto" checked="">
+      <label for="theme-auto">Auto</label>
+    </fieldset>
+  </div>
+</footer>
+
+
+    <script defer="" src="/assets/js/navigation.js"></script>
+    <script defer="" src="/assets/vendor/matter-js/matter.min.js"></script>
+    <script type="module" src="/assets/js/plane-shapes.js"></script>
+    
+      <script id="math-macros" type="application/json">{"\\C":"\\mathbb{C}","\\E":"\\mathbb{E}","\\N":"\\mathbb{N}","\\P":"\\mathbb{P}","\\Q":"\\mathbb{Q}","\\R":"\\mathbb{R}","\\Z":"\\mathbb{Z}"}</script>
+      
+      
+        <script id="math-preamble" type="application/json">"\\newcommand{\\bx}{\\mathbf{x}}"</script>
+      
+      <script defer="" src="/assets/vendor/katex/katex.min.js"></script>
+      <script defer="" src="/assets/vendor/katex/contrib/auto-render.min.js"></script>
+      <script type="module" src="/assets/js/math.js"></script>
+    
+    
+    
+      <script defer="" src="/assets/js/citation.js"></script>
+    
+    
+      <script type="module" src="/assets/posts/reiher/scallops.js"></script>
+    
+  
+
+</body></html>
