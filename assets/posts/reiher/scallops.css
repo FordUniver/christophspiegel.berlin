@@ -1,0 +1,81 @@
+figure.scallops {
+  --blank: color-mix(in srgb, var(--ink) 7%, var(--paper));
+  margin-inline: 0;
+  break-inside: avoid;
+}
+
+.scallops .figure-body {
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+}
+
+.sc-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-right: 6px;
+}
+
+.sc-controls label {
+  display: inline-flex;
+  align-items: center;
+  gap: .2rem;
+  font-size: .95rem;
+  white-space: nowrap;
+}
+
+.sc-controls input[type="number"] {
+  width: 2.6rem;
+  padding: .2rem .25rem;
+  border: 1px solid var(--control-rule);
+  border-radius: 4px;
+  color: var(--ink);
+  background: var(--surface);
+  text-align: center;
+  font: inherit;
+}
+
+.sc-controls input::-webkit-inner-spin-button {
+  opacity: 1;
+}
+
+.sc-controls input[aria-invalid="true"] { border-color: var(--danger); }
+
+.sc-error:not(:empty) {
+  color: var(--danger);
+  margin-top: .25rem;
+  font-size: .85rem;
+}
+
+.sc-plot {
+  width: 100%;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: ew-resize;
+}
+
+.scallops input[type="range"] {
+  display: block;
+  min-width: 0;
+  height: 32px;
+  margin: 0;
+  cursor: ew-resize;
+  accent-color: var(--accent-warm);
+}
+
+@media screen and (max-width: 26rem) {
+  .post-content .katex-display > .katex { font-size: min(1.21em, 5vw); }
+}
+
+@media (pointer: coarse) {
+  .scallops input { min-height: 44px; }
+}
+
+@media print {
+  .sc-controls, .sc-error { display: none; }
+  .sc-plot { height: 16rem; }
+  .post-content h2 { break-after: avoid; }
+  .environment-theorem, .environment-lemma, .katex-display { break-inside: avoid; }
+}
